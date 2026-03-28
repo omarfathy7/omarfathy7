@@ -27,10 +27,7 @@ and creating digital experiences across AI, data, and creative tech.
 ## > interests.modules
 
 - Artificial Intelligence & Data Science  
-- Game Development  
-- Video Editing & Motion Graphics  
-- Graphic Design & 3D (Blender)  
-- Movies, Anime, Sports  
+ 
 
 ---
 
@@ -66,7 +63,7 @@ and creating digital experiences across AI, data, and creative tech.
 
 ## > connect.exe
 
-LinkedIn: soon  
-Email: soon  
+LinkedIn: www.linkedin.com/in/omar-fathy-74737b308
+Email: of94440@gmail.com
 
 status: online
